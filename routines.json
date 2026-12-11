@@ -1,0 +1,22 @@
+{
+  "Morning": {
+    "steps": [
+      "Wake up at 6:30",
+      "Drink water",
+      "Brush teeth",
+      "Exercise 20 min",
+      "Breakfast",
+      "Review today's plan"
+    ],
+    "times_completed": 1
+  },
+  "Night": {
+    "steps": [
+      "Pack school bag",
+      "Review tomorrow's plan",
+      "Read 10 pages",
+      "Sleep by 22:00"
+    ],
+    "times_completed": 0
+  }
+}
